@@ -5,7 +5,7 @@
 Built for the Scaler x Wispr hackathon, *Build voice-first tools for India*.
 
 - Demo video (3 min): https://youtu.be/zkfZCgh18CY
-- Pitch deck (PDF): YOUR_DECK_LINK_OR_docs/ PATH
+- Pitch deck (PDF): https://github.com/prasin-k-m/Kanakkapilla-voice-first-credit-ledger/blob/main/docs/Kanakkapilla_Pitch_Deck.pdf
 
 ## The problem
 

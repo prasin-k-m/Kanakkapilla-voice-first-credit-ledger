@@ -4,7 +4,7 @@
 
 Built for the Scaler x Wispr hackathon, *Build voice-first tools for India*.
 
-- Demo video (3 min): YOUR_YOUTUBE_LINK
+- Demo video (3 min): https://youtu.be/zkfZCgh18CY
 - Pitch deck (PDF): YOUR_DECK_LINK_OR_docs/ PATH
 
 ## The problem
